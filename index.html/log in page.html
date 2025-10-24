@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-image: url('another.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-container {
+      background-color: rgba(255, 240, 245, 0.95);
+      width: 380px;
+      padding: 40px;
+      border-radius: 15px;
+      border: 2px solid #5b9fff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      color: #000;
+      margin-bottom: 25px;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      background-color: #dcdcdc;
+      color: #333;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .login-container input::placeholder {
+      color: #5b9fff;
+    }
+
+    .forgot-password {
+      text-align: right;
+      font-size: 13px;
+      color: #333;
+      margin-bottom: 15px;
+      font-style: italic;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      background-color: #5b66ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .login-container button:hover {
+      background-color: #3741d9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h1>LOG IN</h1>
+    <form onsubmit="return goToLandingPage(event)">
+      <input type="email" placeholder="Enter your email" required>
+      <input type="password" placeholder="Enter your password" required>
+      <p class="forgot-password">Forgot password?</p>
+      <button type="submit">LOG IN</button>
+    </form>
+  </div>
+
+  <script>
+    function goToLandingPage(event) {
+      event.preventDefault(); 
+      window.location.href = "landing page.html"; 
+    }
+  </script>
+
+</body>
+</html>
